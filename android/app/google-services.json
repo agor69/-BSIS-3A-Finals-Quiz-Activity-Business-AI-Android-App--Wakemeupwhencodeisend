@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "460004618235",
+    "project_id": "business-ai-app-6b90d",
+    "storage_bucket": "business-ai-app-6b90d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460004618235:android:8a5bffb5d8e5f9da02e55e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA--_ii1TR0zQlAoPGAvqGfaAXr-Ltt6uY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460004618235:android:b44cdcdee99a35e902e55e",
+        "android_client_info": {
+          "package_name": "com.flutter_application_12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA--_ii1TR0zQlAoPGAvqGfaAXr-Ltt6uY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
